@@ -1,5 +1,5 @@
 /* Service Worker for Jonah's Jungle Dreams — offline-ready cache-first */
-const CACHE_NAME = 'jonahs-jungle-dreams-v1';
+const CACHE_NAME = 'jonahs-jungle-dreams-v2';
 
 const IMAGE_NAMES = [
   'cover',

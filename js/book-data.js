@@ -47,7 +47,7 @@ export const BOOK_PAGES = [
     orientation: 'portrait',
     title: 'The Blue Jeans Frog',
     caption: 'Tucked beneath a leafy green blanket',
-    text: 'Tucked cozily underneath a big green leaf is the Strawberry Poison Dart Frog—also called the Blue Jeans Frog—with a glowing orange-red back and dark blue legs that look just like a pair of tiny jeans. He has already found his favorite leafy blanket to hide under until the morning sun returns.',
+    text: 'Tucked cozily underneath a big green leaf is the Blue Jeans Poison Dart Frog, with a glowing orange-red back and dark blue legs that look just like a pair of tiny jeans. He has already found his favorite leafy blanket to hide under until the morning sun returns.',
     goodnight: 'Goodnight, bright little Blue Jeans Frog.',
   },
   {

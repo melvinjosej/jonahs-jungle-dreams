@@ -772,6 +772,16 @@ a:focus-visible {
   transform: translateX(-50%) scale(0.96);
 }
 
+/* Keep the pill clear of the Blue Jeans frog resting in the bottom-right corner */
+.listen-pill[data-audio="02-blue-jeans-frog.mp3"] {
+  left: clamp(10px, 2.5vw, 14px);
+  transform: none;
+}
+
+.listen-pill[data-audio="02-blue-jeans-frog.mp3"]:active {
+  transform: scale(0.96);
+}
+
 .listen-pill.is-playing {
   background: rgba(230, 184, 92, 0.95);
   color: #0e1f18;
