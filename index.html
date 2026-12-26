@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="warm">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>Jonah's Jungle Dreams — A Rainforest Bedtime Story</title>
+  <meta name="description" content="A cozy, tappable rainforest bedtime storybook for Jonah, remembering ten quiet friends from a night walk in La Fortuna, Costa Rica.">
+
+  <!-- PWA & Mobile Web App -->
+  <link rel="manifest" href="./manifest.webmanifest">
+  <meta name="theme-color" content="#162d24" id="meta-theme-color">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Jungle Dreams">
+  <meta name="mobile-web-app-capable" content="yes">
+
+  <!-- Icons -->
+  <link rel="icon" type="image/png" sizes="64x64" href="./assets/icons/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/icons/apple-touch-icon.png">
+
+  <!-- Warm Storybook Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Lora:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+
+  <!-- Apply saved theme before first paint to avoid flash -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('jjd-theme');
+        if (saved === 'night' || saved === 'warm') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <div class="app-viewport">
+    <main class="book-shell" id="book-shell" data-page-tone="dark" aria-label="Jonah's Jungle Dreams storybook">
+      <!-- 3D Page-Turn Stage -->
+      <div class="book-stage" id="book-stage" role="region" aria-roledescription="storybook" aria-label="Storybook pages">
+        <!-- 13 .book-sheet elements rendered by js/app.js -->
+      </div>
+
+      <!-- Minimal Top-Right Floating Chrome -->
+      <header class="top-chrome" data-no-flip aria-label="Reading controls">
+        <button
+          type="button"
+          class="icon-btn"
+          id="btn-rain"
+          data-no-flip
+          aria-label="Turn on gentle rainforest rain"
+          aria-pressed="false"
+          title="Gentle rainforest rain"
+        >
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 14.5A4.5 4.5 0 0 1 6.7 6.4a5.5 5.5 0 0 1 10.6 1.2A3.8 3.8 0 0 1 19 14.9"/>
+            <path class="rain-drop rain-drop-1" d="M8 16.5v3"/>
+            <path class="rain-drop rain-drop-2" d="M12 17.5v3"/>
+            <path class="rain-drop rain-drop-3" d="M16 16.5v3"/>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn"
+          id="btn-theme"
+          data-no-flip
+          aria-label="Switch to Cozy Night mode"
+          aria-pressed="false"
+          title="Warm / Cozy Night mode"
+        >
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20.3 14.6A8.5 8.5 0 1 1 9.4 3.7a6.8 6.8 0 0 0 10.9 10.9Z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn"
+          id="btn-mute"
+          data-no-flip
+          aria-label="Mute all sounds"
+          aria-pressed="false"
+          title="Sound on / off"
+        >
+          <svg class="icon-sound-on" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M11 5 6 9H3v6h3l5 4V5Z"/>
+            <path d="M15.5 8.5a5 5 0 0 1 0 7"/>
+            <path d="M18.8 5.8a8.8 8.8 0 0 1 0 12.4"/>
+          </svg>
+          <svg class="icon-sound-off" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M11 5 6 9H3v6h3l5 4V5Z"/>
+            <path d="m21 9-6 6M15 9l6 6"/>
+          </svg>
+        </button>
+      </header>
+
+      <!-- First-time Navigation Hint (shown once on Opening page) -->
+      <div class="tap-hint" id="tap-hint" role="status" aria-live="polite" aria-hidden="true">
+        ‹ Tap left: back &nbsp;·&nbsp; Tap right: next ›
+      </div>
+
+      <!-- Subtle Bottom Navigation Bar -->
+      <nav class="bottom-bar" data-no-flip aria-label="Page navigation">
+        <button
+          type="button"
+          class="nav-btn nav-btn--prev"
+          id="btn-prev"
+          data-no-flip
+          aria-label="Previous page"
+          disabled
+        >
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m15 18-6-6 6-6"/>
+          </svg>
+        </button>
+
+        <div class="progress-dots" id="progress-dots" aria-hidden="true"></div>
+
+        <button
+          type="button"
+          class="nav-btn nav-btn--next"
+          id="btn-next"
+          data-no-flip
+          aria-label="Next page"
+        >
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m9 18 6-6-6-6"/>
+          </svg>
+        </button>
+      </nav>
+
+      <!-- Screen-reader live page announcer -->
+      <div class="sr-only" id="page-announcer" aria-live="polite" aria-atomic="true"></div>
+    </main>
+  </div>
+
+  <!-- Sound Credits Modal -->
+  <div class="modal-backdrop" id="credits-modal" data-no-flip hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="credits-title" data-no-flip>
+      <div class="modal-header">
+        <div>
+          <p class="modal-eyebrow">RECORDINGS &amp; ATTRIBUTION</p>
+          <h2 class="modal-title" id="credits-title">Sound Credits</h2>
+        </div>
+        <button type="button" class="icon-btn modal-close" id="btn-close-credits" aria-label="Close sound credits">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="credits-list">
+        <!-- Populated from ./assets/audio/credits.json with graceful fallback -->
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

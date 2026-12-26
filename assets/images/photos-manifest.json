@@ -1,0 +1,82 @@
+{
+  "01-masked-tree-frog": {
+    "width": 1051,
+    "height": 1400,
+    "aspectRatio": 0.7507,
+    "objectPosition": "48% 60%",
+    "webpBytes": 150930,
+    "jpgBytes": 226802
+  },
+  "02-blue-jeans-frog": {
+    "width": 1051,
+    "height": 1400,
+    "aspectRatio": 0.7507,
+    "objectPosition": "43% 54%",
+    "webpBytes": 94112,
+    "jpgBytes": 174861
+  },
+  "03-leaf-katydid": {
+    "width": 788,
+    "height": 1400,
+    "aspectRatio": 0.5629,
+    "objectPosition": "52% 58%",
+    "webpBytes": 102664,
+    "jpgBytes": 162300
+  },
+  "04-golden-tree-frog": {
+    "width": 1051,
+    "height": 1400,
+    "aspectRatio": 0.7507,
+    "objectPosition": "45% 59%",
+    "webpBytes": 46182,
+    "jpgBytes": 106618
+  },
+  "05-wandering-spider": {
+    "width": 1051,
+    "height": 1400,
+    "aspectRatio": 0.7507,
+    "objectPosition": "31% 65%",
+    "webpBytes": 204132,
+    "jpgBytes": 263548
+  },
+  "06-cat-eyed-snake": {
+    "width": 788,
+    "height": 1400,
+    "aspectRatio": 0.5629,
+    "objectPosition": "60% 58%",
+    "webpBytes": 152542,
+    "jpgBytes": 193338
+  },
+  "07-eyelash-viper": {
+    "width": 1051,
+    "height": 1400,
+    "aspectRatio": 0.7507,
+    "objectPosition": "45% 53%",
+    "webpBytes": 191726,
+    "jpgBytes": 267787
+  },
+  "08-glass-frog": {
+    "width": 1051,
+    "height": 1400,
+    "aspectRatio": 0.7507,
+    "objectPosition": "43% 49%",
+    "webpBytes": 134192,
+    "jpgBytes": 178215
+  },
+  "09-red-eyed-tree-frog": {
+    "width": 1400,
+    "height": 788,
+    "aspectRatio": 1.7766,
+    "objectPosition": "55% 58%",
+    "webpBytes": 89934,
+    "jpgBytes": 127776
+  },
+  "10-smooth-skinned-toad": {
+    "width": 1051,
+    "height": 1400,
+    "aspectRatio": 0.7507,
+    "objectPosition": "29% 54%",
+    "webpBytes": 174820,
+    "jpgBytes": 248002
+  }
+}

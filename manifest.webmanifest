@@ -1,0 +1,25 @@
+{
+  "name": "Jonah's Jungle Dreams",
+  "short_name": "Jungle Dreams",
+  "description": "A cozy, tappable rainforest bedtime storybook for Jonah, after a night walk in La Fortuna, Costa Rica.",
+  "display": "standalone",
+  "orientation": "portrait",
+  "start_url": "./",
+  "scope": "./",
+  "background_color": "#0e1b16",
+  "theme_color": "#162d24",
+  "icons": [
+    {
+      "src": "./assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
